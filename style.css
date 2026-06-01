@@ -1,0 +1,78 @@
+body{
+    margin-top: 100px;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    background-color: rgb(25, 95, 95);
+}
+.calculator{
+    background-color: black;
+    height: 30rem;
+    width: 20rem;
+}
+
+.input1{
+    width: 19rem;
+    border: none;
+    outline: none;
+    background-color: black;
+}
+#result{
+    height: 50px;
+    font-size: 30px;
+    text-align: right;
+    color: white;
+}
+#history{
+    height: 28px;
+    font-size: 16px;
+    text-align: right;
+    color: rgb(131, 127, 127);
+    font-family: Arial, Helvetica, sans-serif;
+}
+.buttons1{
+    background-color: rgb(139, 130, 130);
+    width: 45px;
+    height: 45px;
+    border: none;
+    border-radius: 30px;
+    font-size: 17px;
+}
+.buttons2{
+    background-color: rgb(19, 18, 18);
+    width: 45px;
+    height: 45px;
+    border: none;
+    border-radius: 30px;
+    color: white;
+    font-size: 15px;
+    font-family: Arial, Helvetica, sans-serif;
+}
+.buttonZero{
+    width: 99px;
+    height: 45px;
+    background-color: rgb(19, 18, 18);
+    color: white;
+    border: none;
+    border-radius: 10px;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+.line{
+    display: flex;  
+    
+}
+.buttons3{
+    background-color: rgb(177, 117, 7);
+    width: 45px;
+    height: 45px;
+    border: none;
+    border-radius: 30px;
+    color: white;
+}
+.line{
+    margin-left: 50px;
+    padding-bottom: 15px;
+    gap: 8px;
+}
